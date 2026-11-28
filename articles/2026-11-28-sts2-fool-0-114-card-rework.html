@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《杀戮尖塔 2》愚者上线两周就被整套重做：这次补丁改的不是数值，是「货币」 · 8bitACG</title>
+<meta name="description" content="Mega Crit 向《杀戮尖塔 2》测试分支推送 v0.114.0，几乎把上线不到两周的新角色「愚者」整套卡组翻了一遍：新增稀有卡「乐观」、重做「成长」「箭刺」「繁花」「调音」，四张牌调换稀有度，塔罗牌「皇帝」从 7 费砍到 3 费。我们把这次补丁里没被算过的账算了一遍：旧的「成长」是清场＋给成长资源的一卡通，新版把它拆成两张专用工具，代价是牌位与抽牌质量；箭矢体系从闭环改成三个单向动作，等于把「引擎」改成「弹药」；而四张牌的稀有度互换根本不写在任何一条数值里，却直接改了成牌速度。另附「每点能量处理一张悲伤」的三货币对照表与编辑部评分 7.4。">
+<link rel="canonical" href="https://8bitacg.com/articles/2026-11-28-sts2-fool-0-114-card-rework.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="../index.html"><span class="logo-mark">8bit</span><span class="logo-acg">ACG</span></a>
+    <nav class="top-nav">
+      <a href="../index.html#games">游戏</a>
+      <a href="../index.html#platforms">平台社区</a>
+      <a href="../index.html#resources">ACG资源</a>
+      <a href="../index.html#search">搜索</a>
+      <a href="index.html">资讯</a>
+    </nav>
+  </div>
+</header>
+
+<section class="block">
+  <div class="wrap" style="max-width: 760px;">
+    <p class="news-date">2026-11-28 · 卡牌构筑 / 平衡深读</p>
+    <h1 class="block-title">《杀戮尖塔 2》愚者上线两周就被整套重做：这次补丁改的不是数值，是「货币」</h1>
+
+    <p><img src="../assets/images/2026-11-28-sts2-fool-0-114-card-rework.jpg" alt="《杀戮尖塔 2》Steam 官方商店截图：战斗界面下方为六张手牌" style="width:100%;border-radius:12px;margin:6px 0 20px;"></p>
+
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      11 月 25 日，Mega Crit 往《杀戮尖塔 2》的测试分支推了一个补丁，版本号 <strong>v0.114.0</strong>。
+      工作室在说明里的第一句话就把意图写在脸上了：<strong>「本次补丁主要围绕 Fool 进行」</strong>。
+    </p>
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      Fool，中文通译「愚者」，是这个系列的第六位可玩角色，也是这次测试版里最新的一个——
+      <strong>上线还不到两周</strong>。两周，一个角色从「玩家刚开始摸索」到「整套卡组重做」，
+      这个速度在卡牌构筑这个品类里相当罕见。
+    </p>
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      中文报道基本都停在「某张牌伤害从 X 改成 Y」的清单式复述。但这次补丁里真正动刀的地方，
+      几乎全在<strong>数值之外</strong>：它改了资源的<strong>货币种类</strong>、改了循环的<strong>方向</strong>、
+      还改了一样任何数值行里都看不见的东西——<strong>稀有度</strong>。
+    </p>
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      先把结论放前面：<strong>这不是一次平衡补丁，是一次重新定价。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">一、先看那个被拆掉的「安全阀」</h2>
+    <p>
+      要理解这次补丁，得先理解愚者的核心机制：<strong>「悲伤（Sadness）」与「喜悦」的拉扯</strong>。
+      大概的规则是——悲伤牌在手里堆太多，会直接把你这一局卡死。
+      所以这个角色从设计上就必须带一个<strong>「安全阀」</strong>：一个能把悲伤批量清掉的出口。
+    </p>
+    <p>
+      原来那个安全阀叫<strong>「成长」（Growth）</strong>，效果是：
+      <strong>消耗手牌中所有悲伤，每消耗一张获得 4（6）点 Stretch。</strong>
+      一句话说清它的地位：<strong>一张卡同时干了两件事</strong>——清场，并把清掉的东西换成成长资源。
+    </p>
+    <p>
+      这次补丁把这张卡拆了。拆成两张：
+    </p>
+    <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:.88rem; line-height:1.65;">
+      <thead>
+        <tr style="background:var(--card,#f6f6f4);">
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">卡牌</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">对 N 张悲伤做什么</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">产出</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">代价</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">旧「成长」</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">全部清掉</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">N × 4（6）点 Stretch</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">1 点能量</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">新「乐观」Optimism（稀有）</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">全部清掉</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">抽 N 张牌</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">1 点能量，<strong>自身被消耗</strong></td>
+        </tr>
+        <tr>
+          <td style="padding:9px 8px;">新「成长」</td>
+          <td style="padding:9px 8px;">只清 1 张</td>
+          <td style="padding:9px 8px;">8（11）点格挡 + <strong>1 张「成长」复制品</strong></td>
+          <td style="padding:9px 8px;">1 点能量，<strong>占一个手牌位</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="color:var(--muted); font-size:.9rem; margin-top:8px;">
+      同一个动作，三种产出，三种货币。这是本文最想让你看到的一张表。
+    </p>
+    <p>
+      看懂这张表，就看懂了这次补丁的逻辑。
+    </p>
+    <p>
+      旧版是一张<strong>万能的卡</strong>：清场、给资源、只花 1 费、还不消耗自己。它没有代价，
+      所以它必然出现在几乎每一套愚者卡组里——<strong>一张没有代价的卡，就是一个没有选择的设计</strong>。
+    </p>
+    <p>
+      新版把它拆成了两件<strong>专用工具</strong>，每件都带一个成本：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>要一次性清干净？</strong>用「乐观」。抽 N 张牌，等于把悲伤换成了手牌。
+        但它<strong>烧掉自己</strong>——你这场战斗只有一次机会用它，用早了浪费，用晚了已经死了。</li>
+      <li><strong>要可持续地处理？</strong>用新「成长」。它只清一张，但会<strong>生一张自己的复制品</strong>。
+        看起来是白赚，实际上每用一次就多占一个手牌位——手牌上限是硬的，你在用「位置」换「次数」。</li>
+    </ul>
+    <p>
+      这一步很关键：<strong>旧版把「清场」和「资源」捆在一起，新版把它们分开卖。</strong>
+      玩家从此必须做决定——这一回合是要牌（乐观），还是要位置（成长）。
+      而「必须做决定」正是卡牌构筑这个品类唯一的乐趣来源。
+    </p>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">顺带一说：新「成长」其实埋了一条正反馈链</h3>
+    <p>
+      还有一个细节值得单独拎出来。新「成长」的效果是「把一张悲伤变成自己的复制品」。
+      这意味着：<strong>每一张新生成的「成长」，都能再造一张「成长」。</strong>
+      只要你手里还有悲伤，这就是一条可以自己喂自己的链。
+    </p>
+    <p>
+      这条链在理论上可以把手里的悲伤<strong>全部转化成「成长」</strong>，代价是每转化一张要花 1 点能量、
+      并且手牌位被一路吃掉。所以它强，但被两个物理约束卡住了：<strong>能量</strong>和<strong>手牌上限</strong>。
+    </p>
+    <p>
+      这是卡牌游戏里最难写对的一类设计——<strong>让强的东西强，但不让它无限</strong>。
+      Mega Crit 的解法不是砍数值，是给它装了两个闸门。这一点比补丁里任何一项 +2 伤害都值得学。
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">二、箭矢体系：闭环被拆成了三个单向动作</h2>
+    <p>
+      愚者的第二条主线是<strong>箭（Arrow）</strong>。旧版的设计是一个漂亮的闭环：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>「箭刺」（Arrow Stab）</strong>：1 费，造成 9（12）点伤害，<strong>若你拥有箭，就从弃牌堆把一张可射击的牌放回手牌</strong>。</li>
+      <li>牌回到手 → 再打 → 再捞回 → 再打。</li>
+    </ul>
+    <p>
+      这个循环的意思是：<strong>箭不是消耗品，是引擎。</strong>你用一支箭换回一张牌，那张牌又帮你把箭打出去，
+      整体是一个自我维持的系统。
+    </p>
+    <p>
+      这次补丁把它拆了，而且拆得很彻底：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>「箭刺」</strong>改为 2 费，13（15）点伤害 + 6（8）点瞄准，<strong>不再从弃牌堆捞牌</strong>。</li>
+      <li><strong>「召回」（Recall）</strong>变成 0 费技能、保留在手牌里，可以把插在敌人身上的箭拔下来——
+        但未升级时<strong>带消耗</strong>，且<strong>不再把弃牌堆的牌移回抽牌堆</strong>。</li>
+      <li><strong>「哇奇」（Wah Ki）</strong>接过「回收」这个职能：从弃牌堆把一张牌<strong>塞进抽牌堆</strong>——
+        注意是「抽牌堆」，不是「手牌」，也不是「弃牌堆回手」。</li>
+    </ul>
+    <p>
+      三个动作，三个方向：<strong>拔箭（战场→手）、洗回（弃牌堆→抽牌堆）、打箭（手→战场）。</strong>
+      它们各自独立，不再互相喂。
+    </p>
+    <p>
+      结论很清楚：<strong>「箭」从可循环的引擎资源，变成了每回合有限的弹药。</strong>
+    </p>
+    <p>
+      但补丁没有只做减法。配套的补偿在同一份清单里，而且方向完全一致——<strong>既然不能循环，就让每一支箭更值钱、更早到手</strong>：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>「箭术」（Archery）</strong>的瞄准从 4（5）提升到 <strong>6（8）</strong>，稀有度由罕见升为稀有。</li>
+      <li><strong>「箭袋」（Quiver）</strong>由稀有降为罕见，升级效果改为<strong>固有</strong>——开局就在手里。</li>
+      <li><strong>「速射」变「双射」</strong>：1 费 + 1 支箭，造成两次 7（10）点伤害。总伤上去了，但它是<strong>两段</strong>。</li>
+      <li><strong>「繁花」变「开花」（Bloom）</strong>：不再消耗所有可射击牌生成一张会成长的「射击」，
+        而是 1 费把<strong>手里任意一张牌</strong>变成新版「射击」。</li>
+      <li><strong>新版「射击」（The Shot）</strong>：0 费，造成 20（25）点伤害，用完消耗。</li>
+    </ul>
+    <p>
+      这里面「繁花 → 开花」的改动尤其值得看。旧版是<strong>「你有多少张牌，就换一张多大的」</strong>——
+      一个上限极高、下限极低的乘算设计；新版是<strong>「你指定一张，换一张固定的」</strong>——
+      一个上下限都很窄的定向转换。
+    </p>
+    <p>
+      从乘算到定量，是这次补丁在箭矢线上唯一贯穿到底的原则：<strong>它不要爆点，要稳定性。</strong>
+      这跟「愚者」这个角色的名字有点反差——塔罗牌里的愚者是纵身一跃的人，而补丁在做的，是给他系安全绳。
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">三、稀有度：一条任何数值表里都看不到的改动</h2>
+    <p>
+      这是全文技术含量最高、也最容易被读漏的一块。
+    </p>
+    <p>
+      补丁里有四张牌<strong>互换了稀有度</strong>：
+    </p>
+    <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:.88rem; line-height:1.65;">
+      <thead>
+        <tr style="background:var(--card,#f6f6f4);">
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">卡牌</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">变化</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">额外调整</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">箭袋 Quiver</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">稀有 → <strong>罕见</strong>（更常见）</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">升级改为固有</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">爆炸箭 Explosive Arrows</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">稀有 → <strong>罕见</strong>（更常见）</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">基础伤害提升至 8</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">动机 Motif</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">罕见 → <strong>稀有</strong>（更少见）</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">—</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 8px;">箭术 Archery</td>
+          <td style="padding:9px 8px;">罕见 → <strong>稀有</strong>（更少见）</td>
+          <td style="padding:9px 8px;">瞄准 4（5）→ 6（8）</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>
+      为什么这个改动比数值改动更重？因为稀有度在《杀戮尖塔》里同时管着三件事：
+      <strong>出现概率、商店价格、以及奖励池的构成比例</strong>。
+    </p>
+    <p>
+      把「箭袋」「爆炸箭」降为罕见，等于让它们<strong>更容易被抽到</strong>；
+      把「动机」「箭术」升为稀有，等于让它们<strong>更难凑齐</strong>。
+      而「箭袋」和「箭术」恰恰是同一套箭矢卡组的<strong>两个核心件</strong>——
+      一个管箭的数量，一个管箭的质量。
+    </p>
+    <p>
+      所以这一组的意图是：<strong>让这套卡组「更容易起步」，但「更不容易做到完美」。</strong>
+      换句话说，它在调整的不是强度，是<strong>成型曲线</strong>——
+      你可以更快地凑出一套能打的箭矢流，但要把它推到上限，需要更多的运气。
+    </p>
+    <p>
+      这类改动在任何「伤害从 X 改为 Y」的清单里都不会出现，因为<strong>它没有数值</strong>。
+      但它对玩家体验的影响，比任何单个数字都大。<strong>你会在三天后才感觉到它，而且说不出是哪条改动造成的。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">四、塔罗牌集体降价：一个设计承诺的低头</h2>
+    <p>
+      愚者的第三套牌是<strong>塔罗牌</strong>。这套牌的设计承诺是「高费、高收益」——
+      你可以花很多能量打一张，换一个改变战局的结算。
+    </p>
+    <p>
+      这次补丁里，有四五张塔罗牌被集体往下调：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>「皇帝」从 7 费降到 3 费。</strong></li>
+      <li><strong>「节制」</strong>的格挡从 30 降到 20。</li>
+      <li><strong>「死神」</strong>的厄运从 75 降到 66。</li>
+      <li><strong>「隐士」</strong>改为抽 3 张（升级 4 张）。</li>
+      <li><strong>「摇篮曲」</strong>升到 1 费，格挡降到 12（16）。</li>
+    </ul>
+    <p>
+      重点在「皇帝」。在一个每回合给 3 点能量的游戏里，一张 7 费的牌意味着什么？
+      意味着<strong>你必须专门为它搭一整套能量体系</strong>——减费、储能、跨回合留能量，一样都不能少。
+    </p>
+    <p>
+      而它现在变成了 3 费。<strong>3 费的意思是：你正常打一回合就能出它。</strong>
+    </p>
+    <p>
+      这不是「加强」，这是一种承认：<strong>那套为了 7 费牌而存在的能量体系，在测试数据里从来没被搭起来过。</strong>
+      玩家拿了「皇帝」，看一眼 7 费，然后放进牌组最深处，再也没打出去。
+    </p>
+    <p>
+      把四张塔罗牌同时往下调，说明「高费高收益」这个承诺在整个塔罗分支上都没兑现。
+      一个承诺被系统性地下调，通常只有两种原因：<strong>要么玩家不愿意为它付出构筑成本，要么付出之后发现收益配不上。</strong>
+      从调整方向看，更可能是前者——<strong>玩家根本没走到「付出」那一步。</strong>
+    </p>
+    <p>
+      顺带说，「神话形态」（Mythologize）这次获得<strong>「虚无」</strong>属性（打出后消失），
+      升级效果也从「让生成的塔罗牌全部预升级」改成「移除虚无」。
+      这是一条方向相反的改动：<strong>它把「一次爆发」改成了「一次性工具」</strong>，
+      跟「皇帝」降价放在一起看，就是塔罗分支的整体降级——<strong>从「终局引擎」降为「可用组件」。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">五、两张「非愚者」的改动，其实更值得看</h2>
+    <p>
+      补丁里有两处不涉及愚者，但设计意图非常清晰。
+    </p>
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">「我的宝贝」（My Shinies）：从单次爆发改成多段计数</h3>
+    <p>
+      旧版：<strong>每拥有 20（10）金币，造成 1 点伤害。</strong>
+      新版：<strong>造成 2（3）点伤害，每拥有 25 金币额外攻击一次。</strong>
+    </p>
+    <p>
+      我们按 300 金币试算一下（编辑部设定，非游戏实测）：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li>旧版：300 ÷ 20 = <strong>15 点伤害，1 段</strong>。</li>
+      <li>新版：1 + 300 ÷ 25 = <strong>13 段 × 2 点 = 26 点伤害</strong>。</li>
+    </ul>
+    <p>
+      总量翻了一倍多，但真正变的不是总量，是<strong>段数：1 → 13</strong>。
+    </p>
+    <p>
+      在《杀戮尖塔》里，段数从来不是视觉效果。<strong>每一段独立结算格挡、独立触发受击类效果、独立吃力量类加成。</strong>
+      所以这张牌从「单次爆发」搬到了「多段计数」这个体系里——
+      它不再是一张泛用的「钱转伤害」卡，它变成了一张<strong>需要配套的组件</strong>。
+    </p>
+    <p>
+      这条改动写在「重做」下面，实际上是一次<strong>换赛道</strong>。
+    </p>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">「难以击杀」（Hard to Kill）：一次语义修正</h3>
+    <p>
+      二幕蜂巢的「外骨骼」敌人有个能力叫「难以击杀」。这次改成：
+      <strong>仅计算生命值损失，不再计算对格挡造成的伤害。</strong>
+    </p>
+    <p>
+      中文整理把它归进「削弱」，也对。但它更准确的定位是<strong>定义修正</strong>：
+      一个叫「难以击杀」的能力，应该管的是<strong>血</strong>，不是<strong>盾</strong>。
+      旧版把格挡吸收也算进减伤，等于这个能力同时在帮你挡伤害——语义溢出了。
+    </p>
+    <p>
+      有意思的是这条改动为什么会现在出现。它说明<strong>已经有一批玩家在系统性地用「打格挡」这条路绕过这个敌人</strong>——
+      不是靠更强的输出，是靠换一种伤害类型。当一条绕路被足够多的人发现，设计方只有两个选择：
+      堵住它，或者承认它。<strong>这次选了承认。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">六、8bitACG 编辑部</h2>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">我们的评分：7.4 / 10（给这次补丁本身）</h3>
+    <p>
+      分数主要给方法论：不砍数值、先拆结构，把「一张没代价的万能卡」拆成「两件各带成本的专用工具」——
+      这是卡牌平衡里最难也最正确的做法。
+      扣分在两处：<strong>一是角色上线不到两周就需要整套重做，说明首次上线时的内部测试覆盖明显不足</strong>；
+      <strong>二是「拆成两张牌」提高了构筑的认知负担</strong>，对新玩家不友好——原来一张卡解决的事，现在要记住两个名字和一个取舍。
+    </p>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">我们的观察</h3>
+    <p>
+      <strong>一、中文媒体对同一张牌有四个名字。</strong>
+      Growth 被译成「成长」，Florescence 被译成「繁花」，The Shot 被译成「射击」或「射击卡」，
+      Wah Ki 被译成「哇奇」「Wah Ki」，同一个补丁在不同报道里出现了两套术语。
+      原因是测试分支没有官方中文，各家用的是机翻加人工。
+      <strong>读者如果要查攻略，建议直接用英文卡名搜</strong>——这也是这一版数据最可靠的检索方式。
+    </p>
+    <p>
+      <strong>二、「消耗」这个词，在这次补丁里当了三次关键旋钮。</strong>
+      「乐观」自身消耗（限制它只能用一次）、「射击」用完消耗（限制它的循环）、
+      「召回」未升级带消耗（限制拔箭的频率）。
+      同一个词，被用来给三种完全不同的东西装上闸门——<strong>这是卡牌游戏里成本最低的限强手段</strong>，
+      因为它不加数值、不改规则，只改「能不能再来一次」。
+    </p>
+    <p>
+      <strong>三、这个补丁仍然只在测试分支。</strong>
+      所有数值都可能再变。中文报道里那些精确到个位数的伤害数字，读的时候要记住：
+      <strong>它们不是定稿，是当前测试版的快照。</strong>这一点几乎所有报道都没提，但它决定了你该不该照着配装。
+    </p>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">我们的观点：这不是削弱，是在教玩家怎么玩</h3>
+    <p>
+      补丁说明的最后一句是：<strong>「未来我们将专注于打磨 Dread。」</strong>
+      而「闪击」「恐惧」两个新模式目前也只在测试分支能玩到。
+      <span style="color:var(--muted);font-size:.9rem;">（中文整理里一处把 Dread 当作角色、一处当作模式，两说并存，以正式分支公告为准。）</span>
+    </p>
+    <p>
+      这句话透露了节奏：愚者这一轮是「修」，下一轮才是「加」。
+      而在「修」的这一轮里，Mega Crit 做的其实是一件教学的事：
+    </p>
+    <p>
+      <strong>他们不是在告诉玩家「这些牌变弱了」，是在告诉玩家「什么算打得聪明」。</strong>
+    </p>
+    <p>
+      旧版的聪明是：拿一张「成长」，清光悲伤，一遍过。
+      新版的聪明是：算清楚这一回合该用「乐观」换手牌，还是用「成长」换位置；
+      算清楚手里还剩几支箭，要不要为下一回合留一张「开花」。
+      <strong>前者是找一张牌，后者是算一笔账。</strong>
+    </p>
+    <p>
+      这也是《杀戮尖塔》这个系列一直在做的事。它的难度从来不来自敌人有多强，
+      而来自<strong>你的每一个决定都有一个你当下看不见的价格</strong>。
+      这次补丁没改这个原则，只是把愚者的价格标签重新写了一遍。
+    </p>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">我们的对比：两种「安全阀」，两个时代</h3>
+    <p>
+      卡牌构筑游戏处理「废牌堆积」这件事，主流只有两条路。
+    </p>
+    <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:.88rem; line-height:1.65;">
+      <thead>
+        <tr style="background:var(--card,#f6f6f4);">
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">做法</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">怎么处理废牌</th>
+          <th style="text-align:left; padding:9px 8px; border-bottom:1px solid #ddd;">优点 / 风险</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;"><strong>删除</strong></td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">直接弃掉、消耗掉、移出牌组</td>
+          <td style="padding:9px 8px; border-bottom:1px solid #eee;">好平衡；但玩家感觉在「打扫卫生」，没有快感</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 8px;"><strong>转化</strong></td>
+          <td style="padding:9px 8px;">把废牌变成另一种资源（愚者走的路）</td>
+          <td style="padding:9px 8px;">有快感、有构筑深度；但容易生成正反馈链，最难平衡</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>
+      愚者选的是「转化」，而这次补丁做的事情是：<strong>保留转化，但用两个物理约束（能量、手牌上限）把链条卡住。</strong>
+    </p>
+    <p>
+      这个选择有个隐含代价，多数报道不会提：<strong>转化类机制的平衡成本远高于删除类</strong>。
+      删除只要调数字；转化要同时盯住「转化率」「复制速度」「手牌占用」三条线。
+      所以愚者这个角色，大概率会在接下来半年里被反复调——不是设计失败，是<strong>这条路本身就贵</strong>。
+    </p>
+
+    <h3 style="margin: 18px 0 8px; font-size: 1.02rem;">我们的实验：同一个动作，三种货币</h3>
+    <p>
+      把三张「处理悲伤」的卡放在同一张表上，用「每点能量处理掉几张悲伤」这一个指标去量，
+      会看到一个挺反常识的结果——<strong>它们根本不在同一个计量单位上。</strong>
+    </p>
+    <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:.85rem; line-height:1.6;">
+      <thead>
+        <tr style="background:var(--card,#f6f6f4);">
+          <th style="text-align:left; padding:8px 6px; border-bottom:1px solid #ddd;">方案（N=3 张悲伤）</th>
+          <th style="text-align:left; padding:8px 6px; border-bottom:1px solid #ddd;">能量</th>
+          <th style="text-align:left; padding:8px 6px; border-bottom:1px solid #ddd;">产出</th>
+          <th style="text-align:left; padding:8px 6px; border-bottom:1px solid #ddd;">货币类型</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">旧「成长」</td>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">1</td>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">12 点 Stretch</td>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">长期数值</td>
+        </tr>
+        <tr>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">新「乐观」</td>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">1</td>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">3 张手牌</td>
+          <td style="padding:8px 6px; border-bottom:1px solid #eee;">当回合选项</td>
+        </tr>
+        <tr>
+          <td style="padding:8px 6px;">新「成长」</td>
+          <td style="padding:8px 6px;">1</td>
+          <td style="padding:8px 6px;">8 点格挡 + 1 张复制品</td>
+          <td style="padding:8px 6px;">生存 + 未来产能</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>
+      三种货币——<strong>长期数值、当回合选项、生存加产能</strong>。
+      它们之间没有汇率，你没法说「12 点 Stretch 等于 3 张手牌」。
+    </p>
+    <p>
+      而这恰恰是这次补丁最深的一处改动：<strong>它把愚者的资源体系从「一种货币」改成了「三种货币」。</strong>
+      旧版只需要算「我攒了多少 Stretch」；新版必须同时算「我还有几张牌位」「这一回合缺不缺格挡」「下一次清场机会还剩几次」。
+    </p>
+    <p>
+      我们的判断是：<strong>这个角色的上限被抬高了，下限也被拉低了。</strong>
+      会算的人能玩出比旧版更强的东西，不会算的人会比旧版死得更早。
+      两周就跑这套补丁，说明测试数据里的分布大概也是这样——<strong>方差太大，只能先拆再建。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">七、总结：一个角色，两周，一次重置</h2>
+    <p>
+      回到开头那个看起来有点夸张的事实：上线不到两周就整套重做。
+    </p>
+    <p>
+      放在别的品类里，这是事故。放在卡牌构筑里，这是<strong>正常的工作方式</strong>——
+      因为这类游戏的平衡不在纸上，在几万人的手牌里。你可以算出一张牌的期望伤害，
+      但你算不出玩家会用它组出什么。
+    </p>
+    <p>
+      这次补丁真正改掉的三件事，按重要性排：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>拆掉了「一张卡解决两件事」的万能牌</strong>，把选择权还给玩家，代价是把认知负担也还给了玩家。</li>
+      <li><strong>把箭矢从引擎改成弹药</strong>，用「更早到手、单支更值钱」补偿「不能循环」。</li>
+      <li><strong>用稀有度而不是数值来调成型速度</strong>，这是最隐形、也最影响手感的一条。</li>
+    </ul>
+    <p>
+      如果你现在要上手，三句话：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>「乐观」别省。</strong>它烧掉自己，攒着不用等于没有。看到悲伤堆到三四张就用。</li>
+      <li><strong>「成长」别贪。</strong>每用一次多占一个手牌位，用两次以上就要开始数自己还剩几张牌能打。</li>
+      <li><strong>箭矢流现在更容易凑、更难完美。</strong>「箭袋」变常见了，先拿它；「箭术」变稀有了，别指望每局都有。</li>
+    </ul>
+    <p>
+      最后提醒一句：<strong>这一切都还在测试分支。</strong>
+      下一版可能又变了。Mega Crit 已经把话说明白了——接下来他们要打磨的是 Dread。
+      愚者这一轮，大概率就是定稿前的最后一次大改；也可能，只是第一次。
+    </p>
+
+    <p style="margin-top: 24px; color: var(--muted); font-size: .92rem;">
+      信息来源：Mega Crit 官方 v0.114.0 测试分支补丁说明（2026-11-25 推送，经多家中文媒体转述）、
+      中文媒体报道与补丁全文中译（2026-11-25 至 11-28，含「成长」「乐观」「箭刺」「繁花」「调音」「神话形态」等改动条目）、
+      《杀戮尖塔 2》Steam 官方商店页（appid 2868840，配图为官方商店截图）。
+      关于「稀有度影响成型曲线」「三种货币」的论述、以及 300 金币的伤害试算，均为编辑部推算与解读，非官方说明；
+      测试分支数值随时可能再调整，请以游戏内实际文本为准。文中卡牌中文译名采用较通行的译法，英文原名可对照补丁说明检索。
+    </p>
+
+    <p style="margin-top: 24px;">
+      <a class="news-more" href="index.html">← 返回资讯列表</a>
+    </p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>8bitACG · 二次元游戏导航门户 — 本站为导航聚合站，外链均指向各官方 / 平台站点，内容仅供交流学习。</p>
+    <p class="copyright">© 2026 8bitACG. Built with GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="../assets/main.js"></script>
+</body>
+</html>
