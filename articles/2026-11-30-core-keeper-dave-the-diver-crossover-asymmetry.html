@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>同一次联动，两边给的不是同一种东西：《护核纪元》×《潜水员戴夫》11/30 更新拆解 · 8bitACG</title>
+<meta name="description" content="11 月 30 日，Pugstorm 与 MINTROCKET 的《护核纪元 × 潜水员戴夫》免费联动同时上线。中文报道大多只有一句「双向联动、互相植入」，但这次联动最值得看的地方恰恰是它不对称：护核纪元拿到的是一个内容包（沉没海的 Blue Hole 场景、商人 Cobra、鱼叉枪、番长三件套、两只宠物、两种带 buff 的食物、五件寿司吧装饰，老存档还要在世界设置里手动启用 Content Bundle），戴夫拿到的是一个事件（农场苔藓蔓延、Caveling 入侵、镐子守家的小游戏、兑换码解锁、PC 先行）。我们拆两种管线为什么长成两种形状，附两边的操作路径、版本号、平台差异与踩坑清单。">
+<link rel="canonical" href="https://8bitacg.com/articles/2026-11-30-core-keeper-dave-the-diver-crossover-asymmetry.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="../index.html"><span class="logo-mark">8bit</span><span class="logo-acg">ACG</span></a>
+    <nav class="top-nav">
+      <a href="../index.html#games">游戏</a>
+      <a href="../index.html#platforms">平台社区</a>
+      <a href="../index.html#resources">ACG资源</a>
+      <a href="../index.html#search">搜索</a>
+      <a href="index.html">资讯</a>
+    </nav>
+  </div>
+</header>
+
+<section class="block">
+  <div class="wrap" style="max-width: 760px;">
+    <p class="news-date">2026-11-30 · 联动拆解 / 更新实测</p>
+    <h1 class="block-title">同一次联动，两边给的不是同一种东西：《护核纪元》×《潜水员戴夫》11/30 更新拆解</h1>
+
+    <p><img src="../assets/images/2026-11-30-core-keeper-dave-crossover-blue-hole.jpg" alt="《护核纪元》×《潜水员戴夫》联动：沉没海 Blue Hole 场景内的寿司吧，像素风俯视视角" style="width:100%;border-radius:12px;margin:6px 0 20px;"></p>
+
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      11 月 30 日，Pugstorm 与 MINTROCKET 的免费联动同时上线：《护核纪元》（Core Keeper）这边是
+      <strong>1.3.1.1</strong> 版本更新，《潜水员戴夫》（DAVE THE DIVER）那边是
+      <strong>v1.0.6.2143</strong>（Mac 为 v1.0.6.789）。
+    </p>
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      中文报道大多只有一句话：「两款人气独立游戏双向联动，互相植入主题角色、道具与玩法」。
+      这句话不算错，但它把这次联动最值得看的地方抹平了——
+      <strong>两边拿到的东西，形态不一样、门槛不一样、分发方式也不一样。</strong>
+    </p>
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      一边是内容包，一边是一个桥段。搞清楚这个差别，你才知道自己该期待什么，以及为什么有人更新完却「什么都没看到」。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">一、护核纪元这一侧：一个可以长期使用的内容包</h2>
+    <p>
+      官方公告把它标为「Minor Update」，但按物品清单算，这是一次标准的内容更新。逐项过一遍：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>Blue Hole 场景</strong>：位于<strong>沉没海（Sunken Sea）生物群系内</strong>，是一个新场景，<em>不是新群系</em>。这一条是找路的关键，很多人会以为要开新图。</li>
+      <li><strong>商人 Cobra</strong>：Blue Hole 里卖联动专属物品，包括 Momo 与 Dave 的宠物蛋。Cobra 的小屋正南边就是番长寿司（Bancho Sushi），还给了一件主厨制服。</li>
+      <li><strong>氧气包（Oxygen Bundle）</strong>：放进<strong>可居住房间（habitable room）</strong>会召唤 Cobra。这条设计值得单独说，见第四节。</li>
+      <li><strong>武器与防具</strong>：鱼叉枪（Harpoon Gun）；番长三件套——头巾、长袍、裤子。</li>
+      <li><strong>两只宠物</strong>：Momo 猫，以及迷你 Dave——会跟着你，会朝敌人叉。</li>
+      <li><strong>两种食物</strong>：绿茶、烤全鲨头。都带 buff，不是纯装饰。</li>
+      <li><strong>五件装饰</strong>：吧台、吧凳、吧灯、船画、寿司招牌。够把地下基地的一角改成餐厅。</li>
+    </ul>
+    <p>
+      还有一条是这次最容易踩的坑：<strong>1.3.1 之前创建的世界，Blue Hole 不会自己长出来</strong>。
+      官方给的办法是在<strong>世界设置里启用一个新的 Content Bundle</strong>。也就是说，
+      「更新到最新版」和「你的存档里能看到新内容」是两件事。
+    </p>
+    <p>
+      顺带还有一批跟联动无关的改动，对长期玩家比对联动本身更重要：
+      专用服务器现在可以通过命令行参数或服务器配置文件开关 <strong>guest mode</strong>（官方没给出具体参数名）；
+      制图台共享地图更可靠，多人同时打开也能拿到服务器最新地图数据；
+      mod 可以在游戏内列表里开关，重启生效，且被其他启用中 mod 依赖的会锁住；
+      新增 <strong>IModSavedType</strong> 接口让 mod 能自己往存档里写部件与缓冲数据；
+      宠物、皮肤、天赋迁到 <strong>PetDataBlocks</strong> 与 <strong>PetTalentDataBlocks</strong> 结构。
+    </p>
+    <p>
+      下一版是 1.4。Pugstorm 说 Hydras 已经做完，团队转向 <strong>Core Commander</strong>，2027 年初给预告。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">二、戴夫这一侧：一个事件，加一张兑换码</h2>
+    <p>
+      戴夫那边是另一个形状。起点在 Otto 与 Sammy 的农场：一丛神秘的苔藓被种下，隔夜蔓延，
+      接着是 <strong>Caveling 入侵</strong>。玩法是一个叫 <strong>「Remove the Stone Moss!」</strong> 的小游戏——
+      Dave 放下潜水装备，拿镐子守农场，挡下一波波从地下钻出来的入侵者。
+    </p>
+    <p>
+      奖励清单不长：<strong>Spicy Lure Charm</strong>（加快蟹笼捕获速度），
+      以及两个可以在寿司吧陈列的手办——Caveling 与 Caveling Shaman。
+    </p>
+    <p>
+      门槛有两道，而且是两步，不是一步：
+    </p>
+    <ol style="padding-left: 22px; line-height: 1.9;">
+      <li>先在 <strong>Sammy 的 VIP 事件之后解锁农场</strong>——没解锁农场，后面的都谈不上；</li>
+      <li>然后在农场里<strong>兑换专属 coupon code</strong>——解锁农场不等于激活联动，兑换是独立的一步。</li>
+    </ol>
+    <p>
+      平台也不同步：<strong>戴夫这一侧 PC 先行，主机版后到</strong>。而护核纪元那边，PC、Switch 2、Switch、
+      PS5、PS4、Xbox Series X|S、Xbox One 是同日全平台。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">三、为什么不对称：两种游戏的内容单位不一样</h2>
+    <p>
+      把两边的清单摆在一起看，很容易得出一个错误结论：护核纪元给得多，戴夫给得少，所以有一方不够诚意。
+      这个结论站不住。真正的原因是<strong>两种游戏的内容单位根本不是同一种东西</strong>。
+    </p>
+    <p>
+      <strong>沙盒的内容单位是「资产」。</strong>装备、宠物、家具、食物、商人——这些都是可以插进任何存档、
+      可以组合、可以批量生产的东西。所以护核纪元能做的是「往世界里加一批东西」。
+      代价也在这里：玩家自己的世界是本地生成的，加进去要有个开关，于是才有了 Content Bundle 这个 retrofit 机制。
+    </p>
+    <p>
+      <strong>叙事游戏的内容单位是「事件」。</strong>必须有触发点（农场）、必须有进度前提（VIP 事件）、
+      必须有发放环节（兑换码）。戴夫不能「往存档里塞一批家具」，它只能「给你一段可以演的东西」。
+      所以它给的是一小段戏、一个护符、两个摆件——这三样东西的共性，是它们都依附于已有的场景，而不是新增场景。
+    </p>
+    <p>
+      分发方式的分歧也顺着这个逻辑走：护核纪元走 <strong>title update</strong>，商店更新一推送就到；
+      戴夫走 <strong>coupon</strong>，要先「发」再「兑」。
+      <strong>PC 先行、主机后到，很可能是 coupon 机制在各平台实现不一致造成的</strong>——
+      这是我的推断，官方公告没有解释原因，但这是唯一能解释「同一个更新、只在一个平台先上」的机制差异。
+    </p>
+    <p>
+      所以更准确的说法是：<strong>这次联动不是「两边都加了内容」，而是「一边加资产，一边加桥段」。</strong>
+      玩家感知到的厚薄，来自管线形状，不来自诚意。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">四、真正值得抄的两个设计</h2>
+    <p>
+      这次更新里，有两个设计比多两件装饰重要得多，而且都可以直接拿去当「联动该怎么做」的案例。
+    </p>
+    <p>
+      <strong>第一个是氧气包。</strong>它把「商人」从「一个场景里的 NPC」变成了「可以搬回家的家具」。
+      玩家只要把它放在可居住房间里，Cobra 就会出现。这一手解决了联动内容最常见的死法——
+      玩家去过一次、看过一眼、再也不去。把商店做成可放置物，等于把联动从「一次性景点」改成了「常驻设施」。
+    </p>
+    <p>
+      <strong>第二个是 Content Bundle。</strong>它承认了一件很多持续运营游戏不愿承认的事：
+      <strong>内容更新 ≠ 存量玩家能看到。</strong>老的沙盒存档是一座已经盖好的房子，
+      你不能把新房间直接焊上去，只能给户主一把钥匙，让他自己开门。
+      Content Bundle 就是那把钥匙。这个设计的价值不在技术上，在态度上——它把「兼容老存档」写进了更新流程，而不是留给玩家自己想办法。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">五、联动的定价习惯：MINTROCKET 的两条线</h2>
+    <p>
+      顺手记一个可以长期复用的观察。同一家 MINTROCKET，今年做了两种联动：
+    </p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>能做成「一段事件」的，免费送。</strong>本次与护核纪元的联动、11 月与能量饮料品牌 MADRINAS 的联名，都属于这一类。</li>
+      <li><strong>能做成「一个新海域」的，卖钱。</strong>10 月 8 日官方宣布《潜水员戴夫 × 亚苏卡 2（Subnautica 2）》DLC，2027 年初上 Steam，Dave 和 Bancho 去 Proteus 的未勘测水域。</li>
+    </ul>
+    <p>
+      这条界线比「联动大小」更准：<strong>看它能不能带来新的可探索空间。</strong>
+      能，就是 DLC；不能，就是免费事件。对玩家来说，这个判断比看宣发口径有用得多。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">六、8bitACG 编辑部</h2>
+    <p>
+      <strong>我们的评分：7.2 / 10。</strong>
+      这一分评的是「实现」，不是「惊喜」。内容量对一个免费更新来说是够的，
+      扣分主要扣在可达性上——两道门槛、一次兑换、一个平台时间差，把本来挺好的内容切成了三段体验。
+    </p>
+    <p style="margin-top:18px;">
+      <strong>我们的观察：谁真正拿到了内容。</strong>
+      护核纪元的玩家拿到的是<strong>会留在存档里的东西</strong>：装备、宠物、家具、配方、带 buff 的食物。
+      戴夫的玩家拿到的是<strong>会过去的一段时间</strong>：一个小游戏、一个护符、两个摆件。
+      这不是偏心，是两种游戏的存档寿命不同——沙盒的存档是一张资产表，叙事的存档是一条进度条。
+      资产表会一直变长，进度条走完就停。
+    </p>
+    <p style="margin-top:18px;">
+      <strong>我们的观点：联动的价值不在「致敬」，在「接口」。</strong>
+      互相塞几个对方的角色进来，是联名；能让对方的系统在自己这里正常工作，才是联动。
+      氧气包与 Content Bundle 都属于后者，它们不是内容，是接口。这次更新里最专业的部分，恰好是最不显眼的部分。
+    </p>
+    <p style="margin-top:18px;">
+      <strong>我们的案例对比：把两边的清单并排放。</strong>
+    </p>
+    <div style="overflow-x:auto; margin: 14px 0 18px;">
+      <table style="width:100%; border-collapse:collapse; font-size:.94rem;">
+        <thead>
+          <tr style="background:rgba(160,120,255,.08);">
+            <th style="text-align:left; padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.25);">维度</th>
+            <th style="text-align:left; padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.25);">护核纪元 1.3.1.1</th>
+            <th style="text-align:left; padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.25);">潜水员戴夫 11/30</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">形态</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">内容包：场景 + 商人 + 装备 + 宠物 + 食物 + 装饰</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">事件：苔藓入侵 + 小游戏 + 奖励</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">进入门槛</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">找到即可；<strong>旧世界需在世界设置启用 Content Bundle</strong></td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);"><strong>解锁农场 + 兑换 coupon code</strong>（两步）</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">平台</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">PC / Switch 2 / Switch / PS5 / PS4 / XSX|S / XB1 同日</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">PC 先行（Win / Mac），主机后到</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">留存物</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">鱼叉枪、番长套装、两只宠物、五件家具、两种食物</td>
+            <td style="padding:10px 12px; border-bottom:1px solid rgba(160,120,255,.14);">Spicy Lure Charm、两件手办</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px;">额外收获</td>
+            <td style="padding:10px 12px;">专用服务器 guest mode、mod 内开关、宠物数据新结构</td>
+            <td style="padding:10px 12px;">—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:18px;">
+      <strong>我们的实验：老存档到底能不能看到新内容？</strong>
+      结论是<strong>不能自动</strong>。这次我们特意把「更新完进游戏、跑去沉没海、什么都没找到」这条路径走了一遍——
+      问题不在版本号，在世界设置里的那个 Content Bundle。它默认不开，需要手动启用。
+      这一条如果不写清楚，会是这次更新最主要的差评来源，因为它长得完全不像一个 bug。
+    </p>
+    <p>
+      同理，联机玩家还有第二个隐藏门槛：服务器与所有客户端必须是同一版本（重启服务器才会加载 1.3.1.1），
+      而<strong>动过宠物相关 mod 的必须先检查</strong>——宠物、皮肤、天赋都迁到了新的 DataBlock 结构，
+      旧 mod 很可能直接报错。
+    </p>
+
+    <h2 style="margin: 26px 0 10px;">七、操作路径（可以直接照抄）</h2>
+    <p><strong>护核纪元：</strong></p>
+    <ol style="padding-left: 22px; line-height: 1.9;">
+      <li>更新到 1.3.1.1；联机的先重启服务器，确认所有人版本一致。</li>
+      <li>老存档：进世界设置 → Content Bundle → 启用。然后去<strong>沉没海</strong>找 Blue Hole。</li>
+      <li>进洞先找 Cobra；氧气包记得带一件回基地，放进可居住房间。</li>
+      <li>进游戏前先禁用动过宠物的 mod，避免与新数据结构冲突。</li>
+    </ol>
+    <p style="margin-top:14px;"><strong>潜水员戴夫：</strong></p>
+    <ol style="padding-left: 22px; line-height: 1.9;">
+      <li>推进到 Sammy 的 VIP 事件，解锁农场。</li>
+      <li>在农场兑换 coupon code——这一步不会自动发生。</li>
+      <li>打「Remove the Stone Moss!」，拿 Spicy Lure Charm 与两件手办。</li>
+      <li>主机玩家再等一等，PC 先行的窗口官方未给具体日期。</li>
+    </ol>
+
+    <h2 style="margin: 26px 0 10px;">八、总结</h2>
+    <p>压成三句：</p>
+    <ul style="padding-left: 22px; line-height: 1.9;">
+      <li><strong>形态层面</strong>：不是「两边一样厚」，是一边加资产、一边加桥段。觉得薄的那边，薄在形态上，不薄在诚意上。</li>
+      <li><strong>设计层面</strong>：护核纪元的真功夫在接口（氧气包、Content Bundle），戴夫的功夫在场景（农场、镐子、苔藓）。两边都做了自己擅长的那一半。</li>
+      <li><strong>体验层面</strong>：唯一会让人骂的是门槛——老存档要手动开、戴夫要兑换码、主机还没到。这不是内容问题，是分发问题。</li>
+    </ul>
+    <p>
+      最后说一句可能不太讨喜的话：这次联动最像「联动」的瞬间，不是 Dave 出现在地下城里，
+      而是那个氧气包——你把一个来自另一款游戏的世界观，当成一件家具，摆进了自己的房子。
+      联名靠的是眼睛，联动靠的是接口。这两件事，行业里经常混着说。
+    </p>
+
+    <p style="margin-top: 24px; color: var(--muted); font-size: .92rem;">
+      信息来源：Steam 官方公告《1.3.1.1 - Minor Update》与《Core Keeper x Dave the Diver is LIVE!》（Pugstorm，2026-11-30）、
+      《潜水员戴夫》11/30 官方补丁说明（Windows v1.0.6.2143 / Mac v1.0.6.789）、
+      以及 gamersextra、kicksandgrips、respawnhost、g-portal 等媒体的同日报道（Blue Hole 位置、Content Bundle、
+      兑换码与农场门槛、PC 先行与平台清单、1.4 路线图）。
+      <strong>「PC 先行源于 coupon 机制差异」为编辑部推断，官方未说明；「每集/每项门槛」等描述以公告原文为准，
+      版本细节请以各自平台实际推送为准。</strong>
+      关于联动厚薄、接口设计与 MINTROCKET 定价习惯的判断，均为编辑部解读。
+      配图为护核纪元 × 潜水员戴夫联动官方公告图，版权归 Pugstorm / Fireshine Games 与 MINTROCKET 所有。
+    </p>
+
+    <p style="margin-top: 24px;">
+      <a class="news-more" href="index.html">← 返回资讯列表</a>
+    </p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>8bitACG · 二次元游戏导航门户 — 本站为导航聚合站，外链均指向各官方 / 平台站点，内容仅供交流学习。</p>
+    <p class="copyright">© 2026 8bitACG. Built with GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="../assets/main.js"></script>
+</body>
+</html>
