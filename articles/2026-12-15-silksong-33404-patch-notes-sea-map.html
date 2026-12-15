@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《丝之歌》1.1.33404：23 条修复里，藏着「悲恸之海」的设计图背面 · 8bitACG</title>
+<meta name="description" content="《空洞骑士：丝之歌》免费内容包「悲恸之海」上线三天后，Team Cherry 推送 1.1.33404（Steam 公告 12 月 14 日 UTC，PC 先行，Switch 1/2 随后）：23 条里 19 条是修 bug、4 条是数值调整，真正动数值的只有寻宝仪距离、异种水生虫概率、墨染时长与一处音量。把 19 条按「状态在哪断了」分成七组，看到的是一张被缝进主图的海图：存档机关、载具内死亡、灵丝升腾越界、敌人 AI 归位，以及一条把本体高庭快捷地图修回原样的 DLC 回归；Lost Lace 穿透与磁石骰隐形被修，也让速通社区的一批技巧当场作废。同期 Steam 同时在线峰值 253,276，是发售峰值的 43%、补丁前日常的 12 倍以上。评分 7.9。">
+<link rel="canonical" href="https://8bitacg.com/articles/2026-12-15-silksong-33404-patch-notes-sea-map.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="../index.html"><span class="logo-mark">8bit</span><span class="logo-acg">ACG</span></a>
+    <nav class="top-nav">
+      <a href="../index.html#games">游戏</a>
+      <a href="../index.html#platforms">平台社区</a>
+      <a href="../index.html#resources">ACG资源</a>
+      <a href="../index.html#search">搜索</a>
+      <a href="index.html">资讯</a>
+    </nav>
+  </div>
+</header>
+
+<section class="block">
+  <div class="wrap" style="max-width: 760px;">
+    <p class="news-date">2026-12-15 · 单机 / 类银河恶魔城 · 补丁说明细读与DLC接缝</p>
+    <h1 class="block-title">《丝之歌》1.1.33404：23 条修复里，藏着「悲恸之海」的设计图背面</h1>
+
+    <p><img src="../assets/images/silksong-sea-of-sorrow-patch-2026.jpg?v=20261215" alt="《空洞骑士：丝之歌》免费扩展「悲恸之海」主视觉：大黄蜂立于贝壳与浪花之间" style="width:100%;border-radius:12px;margin:6px 0 20px;"></p>
+
+    <p style="color:var(--muted); margin-bottom: 18px;">
+      12 月 11 日深夜（北京时间约 23:00），Team Cherry 的免费扩展<strong>「悲恸之海」（Sea of Sorrow）</strong>全平台上线。
+      三天后，官方在 Steam 贴出<strong>1.1.33404</strong> 补丁说明，PC 版先行推送，Switch 与 Switch 2 随后跟上
+      （Steam 公告发布于 12 月 14 日 UTC；任天堂系媒体 Nintendo Life 标注的日期是 12 月 15 日，中文媒体也在 15 日跟进）。
+    </p>
+    <p>
+      这类补丁稿通常只做一件事：把最滑稽的一条摘出来当标题。这次被各大站选中的是「被格罗尔的粪便击中」（getting hit by Groll poop）和「深渊尖啸太吵了」。
+      但在我们看来，这份只有 23 条的说明比它看起来值钱得多——<strong>它是「悲恸之海」这张海图的背面：正面是玩法，背面是每一处会断的状态。</strong>
+      本刊 11 月 27 日写过，这次更新「不是一段 DLC，是缝进本体的一张海图」；第一个补丁修的，恰好全是缝线处的针脚。
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">一、先摆数字：十九修、四调，没有一条新内容</h2>
+    <p>
+      把官方补丁说明逐条拆开数：<strong>23 条</strong>，其中 <strong>19 条是修复</strong>，<strong>4 条是数值与体验调整</strong>：
+    </p>
+    <p>
+      · <strong>寻宝仪（Trextant）</strong>目标距离<strong>略微缩短</strong>——中文媒体直接把它读成「寻宝仪被削弱」；<br>
+      · 钓到与上一次<strong>不同种水生虫（reelbug）</strong>的概率略微提高；<br>
+      · 敌人<strong>库特勒（Kuttler）</strong>攻击造成的墨染效果<strong>持续时间延长</strong>（对玩家是难度上调）；<br>
+      · 海底区域传来的<strong>深渊尖啸（Abyss screams）音量调低</strong>。
+    </p>
+    <p>
+      23 条里<strong>没有一条</strong>是新增内容、剧情文本修正或性能优化。这是一个很清晰的信号：内容本身已经交付完了，首轮补丁要干的只有一件事——把「新系统 × 旧规则」的组合全部跑一遍。
+    </p>
+    <p>
+      再看它上线时的热度，才知道这一遍跑得有多必要。据 SteamDB 数据（经 PlayGround.ru 报道）：「悲恸之海」上线后，Steam 同时在线峰值冲到 <strong>253,276</strong> 人；
+      而扩展发布前，这个数字的日常水平是<strong>约 20,000</strong>——<strong>约 12.7 倍</strong>。它同时也是 2025 年 9 月 6 日发售峰值 <strong>587,150</strong> 的约 <strong>43%</strong>，
+      让这款发售已一年三个月的游戏<strong>重返 Steam 最热门前十</strong>。预热时我们的判断是「DLC 会带来一次复播」；现在复播的规模是十二倍，而不是零头。
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">二、把 19 条修复按「状态在哪断了」分成七组</h2>
+    <p>
+      单独看每一条，它们像一串不相关的倒霉事。按「游戏状态在哪个环节断裂」归类之后，结构就出来了：
+    </p>
+    <p>
+      <strong>① 存档与会话状态（3 条）。</strong>加莫加（Gamorga）的门机关在激活后立刻存档退出就会失灵；与生质迪娅（Plasmidia）同归于尽后返回，竞技场状态异常；<strong>投线器（Linecaster）的捕获概率在退回主菜单时没有被正确重置</strong>。
+      三条都指向同一件事：这些机关和概率是<strong>有记忆的</strong>，而游戏的存档／退菜单流程没把这层记忆照顾好。换句话说，这是三个「本来就是状态机」的设计，被读档流程撕开了口子。
+    </p>
+    <p>
+      <strong>② 船虫（Boatbug）载具与受击结算（3 条）。</strong>乘船虫离开海底岛屿时被格罗尔的粪便击中；在加莫加使用储液针管（Extractor）时受击；最重的是第三条——<strong>乘船虫做飞鳞捕获（Flinncatching）时死亡，工具没有返还</strong>。
+      玩家被放进一个原本不存在的状态（在载具上、在水里、边钓鱼边死），旧代码里那套「死亡后道具归还」的路径没覆盖到它，于是工具直接丢了。这是典型的「新系统撞上旧结算」。
+    </p>
+    <p>
+      <strong>③ 碰撞、越界与隐形（5 条）。</strong>灵丝升腾（Silk Soar）在海底区域的多处越界；大黄蜂有时能<strong>穿过失心蕾丝（Lost Lace）而不受伤</strong>；大黄蜂停在特定位置时黑寡妇（Widow）不会重返战斗；掘洞钻（Delver’s Drill）无法在炽焰之父（Father of the Flame）的核心上弹起；大黄蜂被幽暗囊（Gloomsac）抓住时，<strong>磁石骰（Magnetite Dice）触发会让她隐形</strong>。
+      这一组是判定系统在「特殊状态叠加」下的失效——越界、穿透、隐形、不返战，本质上都是同一类问题：本体很稳的碰撞与无敌判定，被新工具、新敌人、新地形叠出了缝隙。
+    </p>
+    <p>
+      <strong>④ 敌人与 NPC 行为归位（3 条）。</strong>大黄蜂被生质迪娅的凝视攻击命中后，齿轮蜂（Coglings）会变得消极；部分敌人在做特定动作时，无法吃满花芯囊（Pollip Pouch）毒液的伤害；第三幕期间<strong>沙克拉（Shakra）不攻击钟心镇（Bellhart）右侧的敌人</strong>——这条其实是本体 NPC 的老毛病，被顺手一起修了。
+    </p>
+    <p>
+      <strong>⑤ 连携与判定（2 条）。</strong>远航者刺击（Seafarer stab）连接特定首领时出问题；燧石板（Flintslate）与盐袋（Salt Satchel）同时生效时使用灵丝技能（Needle Arts）出问题。两条都是「两件正确的东西同时用就不对」。
+    </p>
+    <p>
+      <strong>⑥ 场景与对白（2 条）。</strong>格罗尔的尸体有时会跨场景残留；穆什卡（Mooshka）在特定情况下错误地把话题说成海湾（the Bay）。
+    </p>
+    <p>
+      <strong>⑦ DLC 压回本体的一条（1 条）。</strong><strong>「悲恸之海」发布后，高庭（High Halls）的快捷地图曾显示为空白。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">三、四条最值得单独拎出来的</h2>
+    <p>
+      <strong>第一条：高庭地图空白，是「插入式更新」的注脚。</strong>
+      高庭是本体后期区域，和海底没有任何直接关系；它变空白，说明「悲恸之海」不是挂在一块独立入口后面的新图，而是被塞进了主地图的数据结构里，一动全局。我们在 11 月 27 日那篇里说过：独立入口的扩展可以单独启动，插进主图的扩展必须动本体——<strong>第一个被挤皱的，就是本体的界面。</strong>
+    </p>
+    <p>
+      <strong>第二条：时速通技巧被单方面回收。</strong>
+      「穿过失心蕾丝不受伤」和「磁石骰触发时隐形」这两条，读起来像普通 bug，但它们的共同点是<strong>稳定、可复现、能省时间</strong>——这正是速通社区会把它做成路线资产的条件。官方把它们修掉，等于在没有预告的情况下改写了速通规则。长线经营动作游戏的补丁一向如此：修 bug 对普通玩家是福音，对挑战社区则是一次强制改卷。
+    </p>
+    <p>
+      <strong>第三条：钓鱼与寻宝，是一套被悄悄校准过的概率曲线。</strong>
+      「投线器概率退出菜单未重置」＋「不同种水生虫概率提高」放在一起看，说明钓鱼不是纯随机——它带着<strong>去重／保底</strong>逻辑，会把玩家往「没钓过的种类」上推；而退出菜单重置，意味着这条曲线是可以被玩家操作重置的。同时寻宝仪距离被缩短，把寻宝的期望时间拉长。
+      <strong>一个给甜头（新种概率），一个收成本（寻宝距离）</strong>，收集循环被重新调平——这也间接解释了一个媒体提到的事实：更新后游戏完成度上限被提到 107%。上限抬高之后，把工具的效率往回压一点，是合理的设计对冲。
+    </p>
+    <p>
+      <strong>第四条：载具内死亡，是这个 DLC 真正的新边界。</strong>
+      船虫相关的两条都发生在「你在载具上／刚离开载具」的一瞬间。本体没有这种移动方式，所以死亡结算、受击判定这些旧代码根本没有为它写过分支。修这两条，等于承认 <strong>DLC 最脆的地方不在首领战，而在「新系统与旧规则的交界处」。</strong>
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">四、8bitACG 编辑部</h2>
+    <p>
+      <strong>我们的评分：7.9 / 10（补丁本身）。</strong>
+      加分：扩展上线三天内就给出首轮修复，23 条覆盖到存档、判定、AI、UI 多个层面；把音量和难度这种「体验问题」和硬 bug 一起处理，没有拖到第二个补丁。扣分：本体 UI 回归出现在首发版本里（高庭地图空白）；主机版推送时间没有在公告里给出明确日程，玩家只能等。
+    </p>
+    <p>
+      <strong>我们的观察：</strong>19 条修复、0 条新增内容。这说明「悲恸之海」的内容体量本身没有问题，问题全部集中在边界上。一个免费内容包最容易被忽略的成本，不是它做了多少小时，而是它上线后要吃下多少个「旧系统没预料到的新状态」。
+    </p>
+    <p>
+      <strong>我们的观点：</strong>这份补丁说明是「海图的背面」。正面是钓鱼、船虫、生质迪娅、失心蕾丝；背面是每一种状态会在哪里掉线。把两面叠起来看，Team Cherry 的这次更新是稳的——它没在第一周急着改数值，而是先把边界修平；调整只有四条，且每一条都很克制。
+    </p>
+    <p>
+      <strong>我们的对比：</strong>2018 年《空洞骑士》本体免费扩展「寻神者」（Godmaster）是<strong>独立入口</strong>——单独进去、单独打，坏也只坏自己。这一次「悲恸之海」是<strong>插进主图</strong>：共用地图、共用存档、共用道具与敌人系统，所以第一周补丁里出现了高庭地图、第三幕 NPC、失心蕾丝这些「和海底没什么关系」的本体条目。<strong>插入式更新与独立入口式更新的维护成本，结构上就不是一回事。</strong>
+    </p>
+    <p>
+      <strong>我们的实验（未来两周可验证的五件事）：</strong>
+    </p>
+    <p>
+      ① Switch 与 Switch 2 的 1.1.33404 实际推送日期，与 PC 差几天；<br>
+      ② 速通社区是否真的弃用「穿透失心蕾丝」「磁石骰隐形」相关路线，并重新提交录像；<br>
+      ③ 寻宝仪距离缩短后，全收集与 107% 完成度的平均时长是否明显上升；<br>
+      ④ 下一轮补丁是否继续处理钓鱼保底／投线器概率，或者把高庭地图之外的快捷地图一并检查；<br>
+      ⑤ Steam 同时在线在圣诞档期能否把 253,276 这个峰值再往上推——这将验证 DLC 的复播是「一次性的回归潮」还是「新常态」。
+    </p>
+
+    <h2 style="margin: 22px 0 10px;">五、总结：真正的商品是「上线之后还能修得好」</h2>
+    <p>
+      把这次补丁放回它的位置：<strong>一个免费、约 5–6 小时内容量的扩展（Nintendo Life 的评测估算），上线三天，Steam 同时在线一度到 25 万人，然后官方用 23 条补丁把它的接缝逐一敲平。</strong>
+      这里没有惊人的新玩法，也没有争议性的削弱——只有一份非常诚实的清单：哪里会掉存档，哪里会穿透，哪里地图会变白，哪里工具会丢。
+    </p>
+    <p>
+      对还在犹豫要不要回坑的玩家，这份清单的意思很简单：<strong>「悲恸之海」的机制本身站得住，需要修的只是它和本体之间的接缝。</strong>
+      而对一家用「沉默 → 短促通知 → 立即兑现」节奏走过了六年的工作室来说，扩展上线三天后就把补丁说明摊开给所有人看——这大概就是他们版本的「兑现」：不是送了多大的海，而是海给了你之后，还愿意回来修它的岸线。
+    </p>
+
+    <p style="margin-top: 24px;">
+      <a class="news-more" href="index.html">← 返回资讯列表</a>
+    </p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>8bitACG · 二次元游戏导航门户 — 本站为导航聚合站，外链均指向各官方 / 平台站点，内容仅供交流学习。</p>
+    <p class="copyright">© 2026 8bitACG. Built with GitHub Pages.</p>
+  </div>
+</footer>
+
+</body>
+</html>
